@@ -9,3 +9,4 @@ username = input("Enter username: ").strip()
         print(f"Login successful! Welcome, {username}.")
     else:
         print("Invalid username or password.")
+print ("welcome")
